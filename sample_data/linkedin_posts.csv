@@ -1,0 +1,6 @@
+Date,ShareCommentary,PostLink
+2024-01-15,"Excited to share my latest project on machine learning! We built a real-time inference pipeline using FastAPI and PyTorch. Latency dropped from 800ms to 120ms after moving to async request batching.",https://linkedin.com/post/1
+2024-02-20,"Key lessons from 5 years in software engineering: 1) Readable code beats clever code. 2) Tests are documentation. 3) Ship early, iterate fast. 4) Your past self wrote that bug — stay humble.",https://linkedin.com/post/2
+2024-03-10,"Just published a new article on system design patterns. Covered event sourcing, CQRS, and saga patterns with real-world trade-offs. Link in comments!",https://linkedin.com/post/3
+2024-04-05,"Joining a new team next month focused on developer tooling. Looking forward to building infrastructure that helps engineers ship faster and with more confidence.",https://linkedin.com/post/4
+2024-05-18,"Open source milestone: our repo crossed 1k stars this week. Grateful for every contributor and user who filed issues and submitted PRs. Community makes the difference.",https://linkedin.com/post/5

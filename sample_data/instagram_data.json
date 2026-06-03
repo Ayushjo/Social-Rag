@@ -1,0 +1,29 @@
+{
+  "posts": [
+    {
+      "caption": "Morning coffee and deep work session. 3 hours of focused coding before the first meeting. This is when the best architecture decisions happen.",
+      "timestamp": "2024-01-15T08:00:00",
+      "permalink": "https://instagram.com/p/abc1"
+    },
+    {
+      "caption": "Behind the scenes of my home office setup: dual monitors, mechanical keyboard, standing desk. The real secret? Noise-cancelling headphones and a strict no-phone policy during focus blocks.",
+      "timestamp": "2024-02-20T16:00:00",
+      "permalink": "https://instagram.com/p/abc2"
+    },
+    {
+      "caption": "Reading list for Q1 2024: Designing Data-Intensive Applications, The Staff Engineer's Path, A Philosophy of Software Design, Building Microservices, and Continuous Delivery. Five books that changed how I think about systems.",
+      "timestamp": "2024-03-10T12:00:00",
+      "permalink": "https://instagram.com/p/abc3"
+    },
+    {
+      "caption": "Attended a local tech meetup on RAG systems and LLM tooling. The energy in the room when people see semantic search working in real-time is incredible. We're early in this wave.",
+      "timestamp": "2024-04-12T19:30:00",
+      "permalink": "https://instagram.com/p/abc4"
+    },
+    {
+      "caption": "Side project weekend: built a CLI tool that summarizes my git commits into weekly reports using GPT-4. Saved about 2 hours of manual writing. Dogfooding AI tooling is the fastest way to learn its limits.",
+      "timestamp": "2024-05-25T10:00:00",
+      "permalink": "https://instagram.com/p/abc5"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id_str": "1001",
+    "full_text": "Just shipped a new feature: async job queue with retry backoff. Three 2am incidents this week. Worth it. #buildinpublic",
+    "created_at": "Mon Jan 15 10:00:00 +0000 2024"
+  },
+  {
+    "id_str": "1002",
+    "full_text": "Thread on async Python patterns (1/5): The biggest mistake I see is treating asyncio like threads. It's cooperative scheduling — one blocking call stalls the whole event loop. Use run_in_executor for CPU work.",
+    "created_at": "Tue Feb 20 14:30:00 +0000 2024"
+  },
+  {
+    "id_str": "1003",
+    "full_text": "Hot take: good naming matters more than comments. A well-named function is self-documenting. Comments explaining WHAT the code does are a sign the code needs refactoring.",
+    "created_at": "Wed Mar 10 09:15:00 +0000 2024"
+  },
+  {
+    "id_str": "1004",
+    "full_text": "Finished migrating our monolith to microservices after 18 months. Verdict: we solved the scaling problem and created 12 new operational problems. Distributed systems are a trade-off, not a solution.",
+    "created_at": "Fri Apr 05 16:45:00 +0000 2024"
+  },
+  {
+    "id_str": "1005",
+    "full_text": "Vector databases are having a moment. ChromaDB for local dev, Qdrant for prod scale. The embedding + cosine search pattern is surprisingly powerful for semantic search use cases.",
+    "created_at": "Sat May 18 11:00:00 +0000 2024"
+  }
+]
